@@ -21,4 +21,4 @@ D3.js TreeMap
 Javascript, PHP, Ajax, MySql, Java 
 
 ## Sample screenshots:
-
+![Screenshot of tool](https://github.com/teekwak/allgrads-hackathon/blob/master/ScreenShot_AdSmart.jpg)
