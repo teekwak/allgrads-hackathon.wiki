@@ -1,7 +1,7 @@
 ## Context
 The first version of the tool was developed during a data science hackathon (http://devpost.com/software/smartads) on May 14 and 15, 2016. The data files used were provided by the hackathon organizers and comprised approximately 30 GB of data in CSV format.
 
-##  Hackathon team:
+##  Hackathon team
 * Christian Adriano (PhD Student in Software Engineering)
 * Chris Gala (Undergraduate student in Computer Science)
 * Sreeja Sthothra Bhashyam (Undergraduate student in Computer Science)
