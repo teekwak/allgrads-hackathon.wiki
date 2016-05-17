@@ -1,8 +1,14 @@
 ## Context
-The first version of the tool was developed during a data science hackathon (http://devpost.com/software/smartads)
-The data files used were provided by the hackathon organizers.
+The first version of the tool was developed during a data science hackathon (http://devpost.com/software/smartads) on May 14 and 15, 2016. The data files used were provided by the hackathon organizers and comprised approximately 30 GB of data in CSV format.
 
-# What it does
+##  Hackathon team:
+* Christian Adriano (PhD Student in Software Engineering)
+* Chris Gala (Undergraduate student in Computer Science)
+* Sreeja Sthothra Bhashyam (Undergraduate student in Computer Science)
+* Siddhartha Desai (Undergraduate student in Computer Science)
+* Thomas Kwak (MSc Student in Software Engineering)
+
+##  What it does
 Our software allows companies to discover apps that are the most profitable to advertise on. We display a map that displays the users' hourly mobility, whether they're at home, commuting, or at work. We then show a tree map that visually represents a categorization of the apps based on their mobility.
 
 ## Classification rules
@@ -20,12 +26,18 @@ Our software allows companies to discover apps that are the most profitable to a
 
 
 ## Platform:
-APIs adopted: 
+###APIs adopted: 
 * Google Maps API
 * D3.js TreeMap
 
 ### Languages adopted:
 Javascript, PHP, Ajax, MySql, and Java 
 
-## Sample screenshot:
+###Data exploration
+We also used Tableau to perform some data exploration (follows some screenshots)
+![Tableau charts](https://github.com/teekwak/allgrads-hackathon/blob/master/tableau/DataExploration_Charts.jpg)
+
+
+## Final tool! 
+Sample screenshot:
 ![Screenshot of tool](https://github.com/teekwak/allgrads-hackathon/blob/master/ScreenShot_AdSmart.jpg)
