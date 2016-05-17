@@ -1,5 +1,5 @@
 ## Context
-The first version of the tool was developed during a hackathon (http://devpost.com/software/smartads)
+The first version of the tool was developed during a data science hackathon (http://devpost.com/software/smartads)
 The data files used were provided by the hackathon organizers.
 
 ## Basic architecture
