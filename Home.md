@@ -1,24 +1,23 @@
-Context
+## Context
 The first version of the tool was developed during a hackathon (http://devpost.com/software/smartads)
 The data files used were provided by the hackathon organizers.
 
-Basic architecture
-File parser: infra-structure to read, write, process, and test large data files
-Classifier: applies categorization rules for the mobility of the device user (home, at work, or commuting)
-Merger: joins the information about device location with the apps the user is potentially utilizing within an hour
+## Basic architecture
+* File parser: infra-structure to read, write, process, and test large data files
+* Classifier: applies categorization rules for the mobility of the device user (home, at work, or commuting)
+* Merger: joins the information about device location with the apps the user is potentially utilizing within an hour
 
-Classification rules
+## Classification rules
 If coordinates of same device are not within a quarter of a mile radius, then categorize the device as moving
 If device is not moving and the data points correspond to business hours (from 8am to 5pm), we assume the device user is at work
 If device is not moving and the data points fell outside business hours (from 8am to 5pm), we assume the device user is at home
 
-APIs adopted:
-GoogleAPI
-TreeMap
+## Platform:
+### APIs adopted: GoogleAPI and TreeMap
 
-Languages adopted:
-PHP and Ajax
+### Languages adopted:
+PHP, Ajax, MySql 
 Java for parsing and classifying
 
-Sample screenshots:
+## Sample screenshots:
 
