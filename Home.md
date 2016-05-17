@@ -25,7 +25,7 @@ Our software allows companies to discover apps that are the most profitable to a
 * Web page: provides GUI to request data by date and presents the results on a Map and a TreeMap (check the Screenshot at the end of this page)
 
 
-## Platform:
+## Technology
 ###APIs adopted: 
 * Google Maps API
 * D3.js TreeMap
