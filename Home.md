@@ -8,17 +8,17 @@ The data files used were provided by the hackathon organizers.
 * Merger: joins the information about device location with the apps the user is potentially utilizing within an hour
 
 ## Classification rules
-If coordinates of same device are not within a quarter of a mile radius, then categorize the device as moving
-If device is not moving and the data points correspond to business hours (from 8am to 5pm), we assume the device user is at work
-If device is not moving and the data points fell outside business hours (from 8am to 5pm), we assume the device user is at home
+* If coordinates of same device are not within a quarter of a mile radius, then categorize the device as moving
+* If device is not moving and the data points correspond to business hours (from 8am to 5pm), we assume the device user is at work
+* If device is not moving and the data points fell outside business hours (from 8am to 5pm), we assume the device user is at home
 
 ## Platform:
 APIs adopted: 
-Google Maps API
-D3.js TreeMap
+* Google Maps API
+* D3.js TreeMap
 
 ### Languages adopted:
-Javascript, PHP, Ajax, MySql, Java 
+Javascript, PHP, Ajax, MySql, and Java 
 
 ## Sample screenshot:
 ![Screenshot of tool](https://github.com/teekwak/allgrads-hackathon/blob/master/ScreenShot_AdSmart.jpg)
