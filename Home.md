@@ -13,11 +13,12 @@ If device is not moving and the data points correspond to business hours (from 8
 If device is not moving and the data points fell outside business hours (from 8am to 5pm), we assume the device user is at home
 
 ## Platform:
-### APIs adopted: GoogleAPI and TreeMap
+APIs adopted: 
+Google Maps API
+D3.js TreeMap
 
 ### Languages adopted:
-PHP, Ajax, MySql 
-Java for parsing and classifying
+Javascript, PHP, Ajax, MySql, Java 
 
 ## Sample screenshots:
 
