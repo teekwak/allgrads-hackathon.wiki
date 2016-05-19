@@ -34,7 +34,7 @@ Our software allows companies to discover apps that are the most profitable to a
 Javascript, PHP, Ajax, MySql, and Java 
 
 ###Data exploration
-We also used Tableau(http://www.tableau.com/) to perform some data exploration.
+We also used [Tableau](http://www.tableau.com/) to perform some data exploration.
 ![Tableau charts](https://github.com/teekwak/allgrads-hackathon/blob/master/tableau/DataExploration_Charts.jpg)
 
 
