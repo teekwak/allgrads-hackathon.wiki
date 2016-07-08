@@ -6,7 +6,7 @@ The first version of the tool was developed during a [data science hackathon](ht
 * Chris Gala (Undergraduate student in Computer Science)
 * Sreeja Sthothra Bhashyam (Undergraduate student in Computer Science)
 * Siddhartha Desai (Undergraduate student in Computer Science)
-* Thomas Kwak (MSc student in Software Engineering)
+* Thomas Kwak (Graduate student in Software Engineering)
 
 ##  What it does
 Our software allows companies to discover apps that are the most profitable to advertise on. We display a map that displays the users' hourly mobility, whether they're at home, commuting, or at work. We then show a tree map that visually represents a categorization of the apps based on their mobility.
